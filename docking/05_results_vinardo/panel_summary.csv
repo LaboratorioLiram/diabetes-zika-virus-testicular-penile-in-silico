@@ -1,0 +1,97 @@
+target,pdb,axis,ligand,role,n_seeds,affinity_mean,affinity_sd,affinity_min,affinity_max,heavy_atoms,ligand_efficiency,mw,logp,torsions,charge,rank_in_target
+PDE5A1,1UDT,NO-cGMP-PDE5,Sildenafil,PDE5 inhibitor,3,-7.348,0.028,-7.379,-7.324,33,0.2227,474.59,1.61,7,0,8
+PDE5A1,1UDT,NO-cGMP-PDE5,Tadalafil,PDE5 inhibitor,3,-8.799,0.007,-8.807,-8.794,29,0.3034,389.41,2.21,1,0,3
+PDE5A1,1UDT,NO-cGMP-PDE5,cGMP,Endogenous nucleotide,3,-6.137,0.007,-6.143,-6.13,23,0.2668,344.2,-2.16,3,-1,10
+PDE5A1,1UDT,NO-cGMP-PDE5,L-Arginine,NOS substrate,3,-4.911,0.255,-5.06,-4.617,12,0.4093,175.21,-5.52,6,1,14
+PDE5A1,1UDT,NO-cGMP-PDE5,NOHA,NOS intermediate,3,-4.765,0.19,-4.884,-4.546,13,0.3665,191.21,-5.5,7,1,15
+PDE5A1,1UDT,NO-cGMP-PDE5,L-NAME,NOS inhibitor,3,-4.999,0.006,-5.005,-4.993,16,0.3125,234.24,-2.35,8,1,13
+PDE5A1,1UDT,NO-cGMP-PDE5,Cholesterol,Steroidogenic substrate,3,-8.246,0.025,-8.273,-8.223,28,0.2945,386.66,7.39,6,0,5
+PDE5A1,1UDT,NO-cGMP-PDE5,Pregnenolone,Steroidogenic intermediate,3,-8.079,0.001,-8.08,-8.078,23,0.3513,316.49,4.52,2,0,6
+PDE5A1,1UDT,NO-cGMP-PDE5,Progesterone,Steroidogenic intermediate,3,-9.055,0.029,-9.083,-9.025,23,0.3937,314.47,4.72,1,0,2
+PDE5A1,1UDT,NO-cGMP-PDE5,Testosterone,Steroid hormone,3,-8.576,0.003,-8.578,-8.572,21,0.4084,288.43,3.88,1,0,4
+PDE5A1,1UDT,NO-cGMP-PDE5,Abiraterone,CYP17A1 inhibitor,3,-10.103,0.006,-10.11,-10.1,26,0.3886,349.52,5.4,2,0,1
+PDE5A1,1UDT,NO-cGMP-PDE5,SAM,MTase cofactor,3,-5.347,0.246,-5.515,-5.065,27,0.198,399.45,-3.97,11,1,12
+PDE5A1,1UDT,NO-cGMP-PDE5,Sinefungin,MTase inhibitor,3,-6.08,0.127,-6.156,-5.934,27,0.2252,382.4,-4.83,12,1,11
+PDE5A1,1UDT,NO-cGMP-PDE5,20-Hydroxyecdysone,Phytoecdysteroid,3,-6.595,0.006,-6.601,-6.59,34,0.194,480.64,1.85,11,0,9
+PDE5A1,1UDT,NO-cGMP-PDE5,Quercetin,Polyphenol,3,-7.727,0.006,-7.731,-7.72,22,0.3512,302.24,1.99,6,0,7
+PDE5A1,1UDT,NO-cGMP-PDE5,Methylglyoxal,Glycation metabolite,3,-3.166,0.08,-3.24,-3.082,5,0.6333,72.06,-0.23,1,0,16
+eNOS,3NOS,NO-cGMP-PDE5,Sildenafil,PDE5 inhibitor,3,-4.259,0.013,-4.269,-4.244,33,0.1291,474.59,1.61,7,0,15
+eNOS,3NOS,NO-cGMP-PDE5,Tadalafil,PDE5 inhibitor,3,-5.698,0.006,-5.705,-5.694,29,0.1965,389.41,2.21,1,0,5
+eNOS,3NOS,NO-cGMP-PDE5,cGMP,Endogenous nucleotide,3,-5.248,0.002,-5.25,-5.246,23,0.2282,344.2,-2.16,3,-1,10
+eNOS,3NOS,NO-cGMP-PDE5,L-Arginine,NOS substrate,3,-5.356,0.035,-5.392,-5.323,12,0.4464,175.21,-5.52,6,1,9
+eNOS,3NOS,NO-cGMP-PDE5,NOHA,NOS intermediate,3,-5.755,0.027,-5.776,-5.724,13,0.4427,191.21,-5.5,7,1,4
+eNOS,3NOS,NO-cGMP-PDE5,L-NAME,NOS inhibitor,3,-6.104,0.344,-6.493,-5.84,16,0.3815,234.24,-2.35,8,1,1
+eNOS,3NOS,NO-cGMP-PDE5,Cholesterol,Steroidogenic substrate,3,-6.042,0.044,-6.069,-5.991,28,0.2158,386.66,7.39,6,0,2
+eNOS,3NOS,NO-cGMP-PDE5,Pregnenolone,Steroidogenic intermediate,3,-4.995,0.001,-4.996,-4.994,23,0.2172,316.49,4.52,2,0,13
+eNOS,3NOS,NO-cGMP-PDE5,Progesterone,Steroidogenic intermediate,3,-5.037,0.004,-5.042,-5.034,23,0.219,314.47,4.72,1,0,12
+eNOS,3NOS,NO-cGMP-PDE5,Testosterone,Steroid hormone,3,-5.571,0.0,-5.571,-5.571,21,0.2653,288.43,3.88,1,0,8
+eNOS,3NOS,NO-cGMP-PDE5,Abiraterone,CYP17A1 inhibitor,3,-5.177,0.002,-5.179,-5.175,26,0.1991,349.52,5.4,2,0,11
+eNOS,3NOS,NO-cGMP-PDE5,SAM,MTase cofactor,3,-4.466,0.335,-4.853,-4.263,27,0.1654,399.45,-3.97,11,1,14
+eNOS,3NOS,NO-cGMP-PDE5,Sinefungin,MTase inhibitor,3,-6.02,0.038,-6.043,-5.976,27,0.223,382.4,-4.83,12,1,3
+eNOS,3NOS,NO-cGMP-PDE5,20-Hydroxyecdysone,Phytoecdysteroid,3,-5.681,0.046,-5.731,-5.642,34,0.1671,480.64,1.85,11,0,6
+eNOS,3NOS,NO-cGMP-PDE5,Quercetin,Polyphenol,3,-5.613,0.004,-5.616,-5.609,22,0.2551,302.24,1.99,6,0,7
+eNOS,3NOS,NO-cGMP-PDE5,Methylglyoxal,Glycation metabolite,3,-3.651,0.029,-3.685,-3.633,5,0.7303,72.06,-0.23,1,0,16
+CYP11A1,3N9Y,Steroidogenesis,Sildenafil,PDE5 inhibitor,3,-5.859,0.012,-5.872,-5.849,33,0.1775,474.59,1.61,7,0,10
+CYP11A1,3N9Y,Steroidogenesis,Tadalafil,PDE5 inhibitor,3,-2.203,0.012,-2.217,-2.195,29,0.076,389.41,2.21,1,0,16
+CYP11A1,3N9Y,Steroidogenesis,cGMP,Endogenous nucleotide,3,-6.434,0.004,-6.438,-6.43,23,0.2797,344.2,-2.16,3,-1,8
+CYP11A1,3N9Y,Steroidogenesis,L-Arginine,NOS substrate,3,-4.673,0.002,-4.675,-4.671,12,0.3894,175.21,-5.52,6,1,14
+CYP11A1,3N9Y,Steroidogenesis,NOHA,NOS intermediate,3,-5.214,0.01,-5.221,-5.202,13,0.4011,191.21,-5.5,7,1,11
+CYP11A1,3N9Y,Steroidogenesis,L-NAME,NOS inhibitor,3,-4.899,0.062,-4.962,-4.838,16,0.3062,234.24,-2.35,8,1,13
+CYP11A1,3N9Y,Steroidogenesis,Cholesterol,Steroidogenic substrate,3,-9.499,0.01,-9.51,-9.493,28,0.3392,386.66,7.39,6,0,1
+CYP11A1,3N9Y,Steroidogenesis,Pregnenolone,Steroidogenic intermediate,3,-8.375,0.002,-8.377,-8.374,23,0.3641,316.49,4.52,2,0,3
+CYP11A1,3N9Y,Steroidogenesis,Progesterone,Steroidogenic intermediate,3,-7.793,0.001,-7.794,-7.793,23,0.3388,314.47,4.72,1,0,5
+CYP11A1,3N9Y,Steroidogenesis,Testosterone,Steroid hormone,3,-7.823,0.002,-7.825,-7.821,21,0.3725,288.43,3.88,1,0,4
+CYP11A1,3N9Y,Steroidogenesis,Abiraterone,CYP17A1 inhibitor,3,-9.399,0.001,-9.4,-9.398,26,0.3615,349.52,5.4,2,0,2
+CYP11A1,3N9Y,Steroidogenesis,SAM,MTase cofactor,3,-5.083,0.136,-5.212,-4.941,27,0.1883,399.45,-3.97,11,1,12
+CYP11A1,3N9Y,Steroidogenesis,Sinefungin,MTase inhibitor,3,-5.912,0.005,-5.917,-5.907,27,0.219,382.4,-4.83,12,1,9
+CYP11A1,3N9Y,Steroidogenesis,20-Hydroxyecdysone,Phytoecdysteroid,3,-6.96,0.01,-6.97,-6.951,34,0.2047,480.64,1.85,11,0,7
+CYP11A1,3N9Y,Steroidogenesis,Quercetin,Polyphenol,3,-7.147,0.001,-7.147,-7.146,22,0.3248,302.24,1.99,6,0,6
+CYP11A1,3N9Y,Steroidogenesis,Methylglyoxal,Glycation metabolite,3,-3.042,0.006,-3.048,-3.037,5,0.6085,72.06,-0.23,1,0,15
+CYP17A1,3RUK,Steroidogenesis,Sildenafil,PDE5 inhibitor,3,-3.183,0.04,-3.227,-3.149,33,0.0965,474.59,1.61,7,0,14
+CYP17A1,3RUK,Steroidogenesis,Tadalafil,PDE5 inhibitor,3,4.099,0.003,4.097,4.102,29,-0.1413,389.41,2.21,1,0,16
+CYP17A1,3RUK,Steroidogenesis,cGMP,Endogenous nucleotide,3,-5.202,0.511,-5.502,-4.612,23,0.2262,344.2,-2.16,3,-1,8
+CYP17A1,3RUK,Steroidogenesis,L-Arginine,NOS substrate,3,-4.093,0.414,-4.338,-3.615,12,0.3411,175.21,-5.52,6,1,12
+CYP17A1,3RUK,Steroidogenesis,NOHA,NOS intermediate,3,-4.638,0.097,-4.75,-4.574,13,0.3568,191.21,-5.5,7,1,11
+CYP17A1,3RUK,Steroidogenesis,L-NAME,NOS inhibitor,3,-3.859,0.031,-3.892,-3.831,16,0.2412,234.24,-2.35,8,1,13
+CYP17A1,3RUK,Steroidogenesis,Cholesterol,Steroidogenic substrate,3,-8.232,0.005,-8.237,-8.227,28,0.294,386.66,7.39,6,0,4
+CYP17A1,3RUK,Steroidogenesis,Pregnenolone,Steroidogenic intermediate,3,-8.797,0.0,-8.797,-8.797,23,0.3825,316.49,4.52,2,0,2
+CYP17A1,3RUK,Steroidogenesis,Progesterone,Steroidogenic intermediate,3,-8.471,0.005,-8.475,-8.466,23,0.3683,314.47,4.72,1,0,3
+CYP17A1,3RUK,Steroidogenesis,Testosterone,Steroid hormone,3,-7.571,0.002,-7.572,-7.569,21,0.3605,288.43,3.88,1,0,5
+CYP17A1,3RUK,Steroidogenesis,Abiraterone,CYP17A1 inhibitor,3,-10.08,0.0,-10.08,-10.08,26,0.3877,349.52,5.4,2,0,1
+CYP17A1,3RUK,Steroidogenesis,SAM,MTase cofactor,3,-4.767,0.004,-4.771,-4.764,27,0.1766,399.45,-3.97,11,1,10
+CYP17A1,3RUK,Steroidogenesis,Sinefungin,MTase inhibitor,3,-5.036,0.036,-5.077,-5.011,27,0.1865,382.4,-4.83,12,1,9
+CYP17A1,3RUK,Steroidogenesis,20-Hydroxyecdysone,Phytoecdysteroid,3,-5.375,0.017,-5.394,-5.36,34,0.1581,480.64,1.85,11,0,7
+CYP17A1,3RUK,Steroidogenesis,Quercetin,Polyphenol,3,-6.386,0.0,-6.386,-6.386,22,0.2903,302.24,1.99,6,0,6
+CYP17A1,3RUK,Steroidogenesis,Methylglyoxal,Glycation metabolite,3,-3.157,0.005,-3.161,-3.152,5,0.6315,72.06,-0.23,1,0,15
+NS2B-NS3pro,5H6V,ZIKV replication,Sildenafil,PDE5 inhibitor,3,-4.906,0.15,-5.035,-4.741,33,0.1487,474.59,1.61,7,0,9
+NS2B-NS3pro,5H6V,ZIKV replication,Tadalafil,PDE5 inhibitor,3,-6.247,0.029,-6.277,-6.22,29,0.2154,389.41,2.21,1,0,3
+NS2B-NS3pro,5H6V,ZIKV replication,cGMP,Endogenous nucleotide,3,-4.877,0.028,-4.91,-4.86,23,0.2121,344.2,-2.16,3,-1,11
+NS2B-NS3pro,5H6V,ZIKV replication,L-Arginine,NOS substrate,3,-4.357,0.036,-4.398,-4.336,12,0.3631,175.21,-5.52,6,1,15
+NS2B-NS3pro,5H6V,ZIKV replication,NOHA,NOS intermediate,3,-4.745,0.205,-4.896,-4.512,13,0.365,191.21,-5.5,7,1,14
+NS2B-NS3pro,5H6V,ZIKV replication,L-NAME,NOS inhibitor,3,-4.884,0.244,-5.07,-4.608,16,0.3052,234.24,-2.35,8,1,10
+NS2B-NS3pro,5H6V,ZIKV replication,Cholesterol,Steroidogenic substrate,3,-4.774,0.202,-5.007,-4.655,28,0.1705,386.66,7.39,6,0,13
+NS2B-NS3pro,5H6V,ZIKV replication,Pregnenolone,Steroidogenic intermediate,3,-5.553,0.036,-5.578,-5.512,23,0.2414,316.49,4.52,2,0,6
+NS2B-NS3pro,5H6V,ZIKV replication,Progesterone,Steroidogenic intermediate,3,-5.408,0.002,-5.409,-5.406,23,0.2351,314.47,4.72,1,0,7
+NS2B-NS3pro,5H6V,ZIKV replication,Testosterone,Steroid hormone,3,-5.956,0.0,-5.956,-5.956,21,0.2836,288.43,3.88,1,0,5
+NS2B-NS3pro,5H6V,ZIKV replication,Abiraterone,CYP17A1 inhibitor,3,-6.286,0.0,-6.286,-6.286,26,0.2418,349.52,5.4,2,0,2
+NS2B-NS3pro,5H6V,ZIKV replication,SAM,MTase cofactor,3,-5.001,0.595,-5.357,-4.315,27,0.1852,399.45,-3.97,11,1,8
+NS2B-NS3pro,5H6V,ZIKV replication,Sinefungin,MTase inhibitor,3,-4.83,0.439,-5.337,-4.561,27,0.1789,382.4,-4.83,12,1,12
+NS2B-NS3pro,5H6V,ZIKV replication,20-Hydroxyecdysone,Phytoecdysteroid,3,-6.469,0.025,-6.487,-6.441,34,0.1903,480.64,1.85,11,0,1
+NS2B-NS3pro,5H6V,ZIKV replication,Quercetin,Polyphenol,3,-6.19,0.002,-6.191,-6.187,22,0.2813,302.24,1.99,6,0,4
+NS2B-NS3pro,5H6V,ZIKV replication,Methylglyoxal,Glycation metabolite,3,-3.179,0.003,-3.181,-3.176,5,0.6358,72.06,-0.23,1,0,16
+NS5-MTase,5KQR,ZIKV replication,Sildenafil,PDE5 inhibitor,3,-5.149,0.25,-5.435,-4.974,33,0.156,474.59,1.61,7,0,9
+NS5-MTase,5KQR,ZIKV replication,Tadalafil,PDE5 inhibitor,3,-6.023,0.049,-6.054,-5.967,29,0.2077,389.41,2.21,1,0,2
+NS5-MTase,5KQR,ZIKV replication,cGMP,Endogenous nucleotide,3,-5.74,0.004,-5.745,-5.737,23,0.2496,344.2,-2.16,3,-1,4
+NS5-MTase,5KQR,ZIKV replication,L-Arginine,NOS substrate,3,-4.644,0.272,-4.912,-4.369,12,0.387,175.21,-5.52,6,1,15
+NS5-MTase,5KQR,ZIKV replication,NOHA,NOS intermediate,3,-4.86,0.367,-5.195,-4.467,13,0.3738,191.21,-5.5,7,1,14
+NS5-MTase,5KQR,ZIKV replication,L-NAME,NOS inhibitor,3,-5.133,0.337,-5.453,-4.782,16,0.3208,234.24,-2.35,8,1,10
+NS5-MTase,5KQR,ZIKV replication,Cholesterol,Steroidogenic substrate,3,-5.105,0.661,-5.868,-4.72,28,0.1823,386.66,7.39,6,0,11
+NS5-MTase,5KQR,ZIKV replication,Pregnenolone,Steroidogenic intermediate,3,-5.083,0.003,-5.085,-5.079,23,0.221,316.49,4.52,2,0,12
+NS5-MTase,5KQR,ZIKV replication,Progesterone,Steroidogenic intermediate,3,-5.027,0.003,-5.029,-5.024,23,0.2186,314.47,4.72,1,0,13
+NS5-MTase,5KQR,ZIKV replication,Testosterone,Steroid hormone,3,-5.44,0.02,-5.463,-5.427,21,0.2591,288.43,3.88,1,0,6
+NS5-MTase,5KQR,ZIKV replication,Abiraterone,CYP17A1 inhibitor,3,-5.837,0.002,-5.839,-5.836,26,0.2245,349.52,5.4,2,0,3
+NS5-MTase,5KQR,ZIKV replication,SAM,MTase cofactor,3,-5.313,0.206,-5.473,-5.08,27,0.1968,399.45,-3.97,11,1,8
+NS5-MTase,5KQR,ZIKV replication,Sinefungin,MTase inhibitor,3,-5.557,0.263,-5.847,-5.332,27,0.2058,382.4,-4.83,12,1,5
+NS5-MTase,5KQR,ZIKV replication,20-Hydroxyecdysone,Phytoecdysteroid,3,-5.434,0.003,-5.437,-5.431,34,0.1598,480.64,1.85,11,0,7
+NS5-MTase,5KQR,ZIKV replication,Quercetin,Polyphenol,3,-6.398,0.0,-6.398,-6.398,22,0.2908,302.24,1.99,6,0,1
+NS5-MTase,5KQR,ZIKV replication,Methylglyoxal,Glycation metabolite,3,-3.505,0.03,-3.523,-3.47,5,0.701,72.06,-0.23,1,0,16

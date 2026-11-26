@@ -1,0 +1,24 @@
+level,name,spearman_raw,spearman_corrected,best_ligand_Vina,best_ligand_Vinardo
+per target (16 ligands),PDE5A1,0.959,0.944,Abiraterone,Abiraterone
+per target (16 ligands),eNOS,0.471,0.947,Tadalafil,L-NAME
+per target (16 ligands),CYP11A1,0.924,0.965,Abiraterone,Cholesterol
+per target (16 ligands),CYP17A1,0.868,0.741,Abiraterone,Abiraterone
+per target (16 ligands),NS2B-NS3pro,0.797,0.815,Tadalafil,20-Hydroxyecdysone
+per target (16 ligands),NS5-MTase,0.688,0.921,Tadalafil,Quercetin
+per ligand (6 targets),Sildenafil,0.6,0.257,PDE5A1,PDE5A1
+per ligand (6 targets),Tadalafil,0.771,0.657,PDE5A1,PDE5A1
+per ligand (6 targets),cGMP,0.829,0.943,CYP11A1,CYP11A1
+per ligand (6 targets),L-Arginine,0.886,0.943,eNOS,eNOS
+per ligand (6 targets),NOHA,0.771,0.829,eNOS,eNOS
+per ligand (6 targets),L-NAME,0.771,1.0,eNOS,eNOS
+per ligand (6 targets),Cholesterol,1.0,0.943,CYP11A1,CYP11A1
+per ligand (6 targets),Pregnenolone,0.829,0.943,CYP17A1,CYP17A1
+per ligand (6 targets),Progesterone,0.714,0.943,CYP17A1,PDE5A1
+per ligand (6 targets),Testosterone,0.6,0.886,CYP11A1,PDE5A1
+per ligand (6 targets),Abiraterone,0.657,0.886,CYP11A1,PDE5A1
+per ligand (6 targets),SAM,0.486,0.829,CYP11A1,PDE5A1
+per ligand (6 targets),Sinefungin,0.714,0.657,PDE5A1,PDE5A1
+per ligand (6 targets),20-Hydroxyecdysone,0.6,0.6,CYP11A1,CYP11A1
+per ligand (6 targets),Quercetin,0.714,-0.371,PDE5A1,PDE5A1
+per ligand (6 targets),Methylglyoxal,0.943,0.771,eNOS,eNOS
+all 96 cells,all,0.836,0.897,,

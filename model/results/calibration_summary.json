@@ -1,0 +1,32 @@
+{
+  "M0": {
+    "n_total": 120000,
+    "n_fit": 740,
+    "n_fit_and_pred": 653,
+    "acceptance_rate": 0.006166666666666667,
+    "seconds": 129.7
+  },
+  "M1": {
+    "n_total": 120000,
+    "n_fit": 543,
+    "n_fit_and_pred": 474,
+    "acceptance_rate": 0.004525,
+    "seconds": 127.9
+  },
+  "settings": {
+    "seed": 260805,
+    "n_draws": 120000,
+    "margin": 0.9,
+    "within_Z": 0.95,
+    "days": [
+      14,
+      28,
+      42
+    ],
+    "t_start": -17.0,
+    "dex_window": [
+      -3.0,
+      9.0
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+scoring,sildenafil_PDE5A1_mean_affinity,rank_in_PDE5A1_of_16,rank_in_PDE5A1_by_seed,rank_in_PDE5A1_corrected_of_16,tadalafil_rank_PDE5A1,top3_ligands_PDE5A1,sildenafil_target_rank_raw,sildenafil_target_rank_corrected,sildenafil_best_target_raw
+Vina,-10.307,6,6/7/6,4,2,"Abiraterone, Tadalafil, Progesterone",1,1,PDE5A1
+Vinardo,-7.348,8,8/8/8,4,3,"Abiraterone, Progesterone, Tadalafil",1,1,PDE5A1

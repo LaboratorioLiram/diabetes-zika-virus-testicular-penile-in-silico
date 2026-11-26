@@ -1,0 +1,8 @@
+constraint,groups,time_dpi,rule,use,source_in_manuscript
+penile_NO,"D;Z;DZ","28;42","value <= 0.90 x control",imposed,"Results, corpora cavernosa and penile nitric oxide: penile nitric oxide levels were decreased in the experimental groups at both time points"
+cavernous_tissue,"D;Z;DZ","28;42","value <= 0.90 x control",imposed,"Results, corpora cavernosa: reduction in the percentage of corpora cavernosa in all three experimental groups at 28 and 42 dpi"
+testosterone,"D;Z;DZ","28;42","value <= 0.90 x control",imposed,"Results, hormonal dosage: all experimental groups had lower testosterone than control at 42 dpi; decrease in the three groups at 28 dpi"
+testosterone_order,"D;DZ vs Z","28","D and DZ at least 5% below Z",imposed,"Results, hormonal dosage: decrease more pronounced in D and DZ at 28 dpi"
+viral_persistence,"DZ vs Z","28","viral burden DZ >= 3 x Z and >= 0.02 of capacity",imposed,"Introduction: hyperglycemia with ZIKV infection increases the viremia period (Dias, Gomes, et al., 2025)"
+plausibility,"D;Z;DZ","28;42","NO >= 0.15 and testosterone >= 0.15 x control",imposed,"Reported values are reduced, not abolished"
+instability_only_in_DZ,"DZ vs D;Z","0-42","peak index DZ > 1.5 and >= 1.25 x max(D, Z)",held_out,"Results: episodes compatible with priapism in DZ; Discussion: not seen in D or Z"

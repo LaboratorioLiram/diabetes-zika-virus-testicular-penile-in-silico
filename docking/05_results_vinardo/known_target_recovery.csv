@@ -1,0 +1,13 @@
+compound,known_target,rank_raw,best_target_raw,rank_corrected,best_target_corrected
+Sildenafil,PDE5A1,1,PDE5A1,1,PDE5A1
+Tadalafil,PDE5A1,1,PDE5A1,1,PDE5A1
+cGMP,PDE5A1,2,CYP11A1,6,NS5-MTase
+L-Arginine,eNOS,1,eNOS,1,eNOS
+NOHA,eNOS,1,eNOS,1,eNOS
+L-NAME,eNOS,1,eNOS,1,eNOS
+Cholesterol,CYP11A1,1,CYP11A1,1,CYP11A1
+Pregnenolone,CYP17A1,1,CYP17A1,1,CYP17A1
+Progesterone,CYP17A1,2,PDE5A1,1,CYP17A1
+Abiraterone,CYP17A1,2,PDE5A1,1,CYP17A1
+SAM,NS5-MTase,2,PDE5A1,1,NS5-MTase
+Sinefungin,NS5-MTase,4,PDE5A1,2,eNOS

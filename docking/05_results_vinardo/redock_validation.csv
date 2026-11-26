@@ -1,0 +1,19 @@
+target,pdb,ligand,ligand_name,seed,top_affinity,top_rmsd,best_mode,best_rmsd,best_mode_affinity,n_modes
+PDE5A1,1UDT,REF_VIA,Sildenafil,260805,-7.342,0.97,1,0.97,-7.342,9
+PDE5A1,1UDT,REF_VIA,Sildenafil,191002,-7.324,0.966,1,0.966,-7.324,9
+PDE5A1,1UDT,REF_VIA,Sildenafil,420042,-7.379,0.971,1,0.971,-7.379,9
+eNOS,3NOS,REF_HAR,N-omega-hydroxy-L-arginine,260805,-5.514,1.067,1,1.067,-5.514,9
+eNOS,3NOS,REF_HAR,N-omega-hydroxy-L-arginine,191002,-5.543,1.035,1,1.035,-5.543,9
+eNOS,3NOS,REF_HAR,N-omega-hydroxy-L-arginine,420042,-5.274,5.737,6,1.55,-4.433,9
+CYP11A1,3N9Y,REF_CLR,Cholesterol,260805,-9.493,0.59,1,0.59,-9.493,7
+CYP11A1,3N9Y,REF_CLR,Cholesterol,191002,-9.493,0.589,1,0.589,-9.493,9
+CYP11A1,3N9Y,REF_CLR,Cholesterol,420042,-9.51,0.58,1,0.58,-9.51,8
+CYP17A1,3RUK,REF_AER,Abiraterone,260805,-10.085,0.474,1,0.474,-10.085,2
+CYP17A1,3RUK,REF_AER,Abiraterone,191002,-10.086,0.474,1,0.474,-10.086,1
+CYP17A1,3RUK,REF_AER,Abiraterone,420042,-10.086,0.474,1,0.474,-10.086,1
+NS2B-NS3pro,5H6V,REF_7HS,Dipeptide inhibitor (compound 7HS),260805,-4.941,2.976,6,1.927,-4.502,9
+NS2B-NS3pro,5H6V,REF_7HS,Dipeptide inhibitor (compound 7HS),191002,-4.645,6.515,7,2.092,-4.11,9
+NS2B-NS3pro,5H6V,REF_7HS,Dipeptide inhibitor (compound 7HS),420042,-4.992,2.838,5,2.226,-4.58,9
+NS5-MTase,5KQR,REF_SAM,S-adenosyl-L-methionine,260805,-5.85,10.414,5,4.509,-5.453,9
+NS5-MTase,5KQR,REF_SAM,S-adenosyl-L-methionine,191002,-5.574,5.212,6,4.39,-5.032,9
+NS5-MTase,5KQR,REF_SAM,S-adenosyl-L-methionine,420042,-5.906,4.643,1,4.643,-5.906,9

@@ -1,0 +1,97 @@
+target,ligand,role,vina_mean_affinity,vinardo_mean_affinity,vina_rank_in_target,vinardo_rank_in_target,vina_residual,vinardo_residual,is_known_target
+PDE5A1,Sildenafil,PDE5 inhibitor,-10.307,-7.348,6,8,-0.529,-1.064,True
+PDE5A1,Tadalafil,PDE5 inhibitor,-11.36,-8.799,2,3,-1.697,-3.487,True
+PDE5A1,cGMP,Endogenous nucleotide,-9.093,-6.137,10,10,0.552,0.636,True
+PDE5A1,L-Arginine,NOS substrate,-5.388,-4.911,15,14,1.047,0.928,False
+PDE5A1,NOHA,NOS intermediate,-6.173,-4.765,13,15,0.602,1.398,False
+PDE5A1,L-NAME,NOS inhibitor,-6.054,-4.999,14,13,1.163,1.148,False
+PDE5A1,Cholesterol,Steroidogenic substrate,-10.743,-8.246,4,5,-0.495,-0.096,False
+PDE5A1,Pregnenolone,Steroidogenic intermediate,-10.557,-8.079,5,6,-0.384,-0.098,False
+PDE5A1,Progesterone,Steroidogenic intermediate,-10.923,-9.055,3,2,-0.68,-1.09,False
+PDE5A1,Testosterone,Steroid hormone,-10.297,-8.576,7,4,-0.256,-0.586,False
+PDE5A1,Abiraterone,CYP17A1 inhibitor,-12.27,-10.103,1,1,-1.037,-1.122,False
+PDE5A1,SAM,MTase cofactor,-8.275,-5.347,12,12,0.511,0.816,False
+PDE5A1,Sinefungin,MTase inhibitor,-8.752,-6.08,11,11,0.29,0.659,False
+PDE5A1,20-Hydroxyecdysone,Phytoecdysteroid,-10.007,-6.595,8,9,0.033,0.658,False
+PDE5A1,Quercetin,Polyphenol,-9.608,-7.727,9,7,-0.006,0.017,False
+PDE5A1,Methylglyoxal,Glycation metabolite,-3.732,-3.166,16,16,0.888,1.284,False
+eNOS,Sildenafil,PDE5 inhibitor,-7.477,-4.259,9,15,0.766,0.446,False
+eNOS,Tadalafil,PDE5 inhibitor,-10.043,-5.698,1,5,-1.915,-1.965,False
+eNOS,cGMP,Endogenous nucleotide,-7.975,-5.248,5,10,0.135,-0.054,False
+eNOS,L-Arginine,NOS substrate,-6.066,-5.356,15,9,-1.166,-1.096,True
+eNOS,NOHA,NOS intermediate,-6.487,-5.755,14,4,-1.247,-1.171,True
+eNOS,L-NAME,NOS inhibitor,-7.557,-6.104,8,1,-1.875,-1.536,True
+eNOS,Cholesterol,Steroidogenic substrate,-7.925,-6.042,7,2,0.789,0.529,False
+eNOS,Pregnenolone,Steroidogenic intermediate,-7.069,-4.995,12,13,1.569,1.407,False
+eNOS,Progesterone,Steroidogenic intermediate,-7.021,-5.037,13,12,1.687,1.35,False
+eNOS,Testosterone,Steroid hormone,-7.424,-5.571,10,8,1.082,0.84,False
+eNOS,Abiraterone,CYP17A1 inhibitor,-7.952,-5.177,6,11,1.746,2.225,False
+eNOS,SAM,MTase cofactor,-7.397,-4.466,11,14,-0.146,0.118,False
+eNOS,Sinefungin,MTase inhibitor,-8.011,-6.02,4,3,-0.504,-0.859,False
+eNOS,20-Hydroxyecdysone,Phytoecdysteroid,-8.448,-5.681,2,6,0.057,-0.007,False
+eNOS,Quercetin,Polyphenol,-8.193,-5.613,3,7,-0.126,0.552,False
+eNOS,Methylglyoxal,Glycation metabolite,-3.94,-3.651,16,16,-0.855,-0.78,False
+CYP11A1,Sildenafil,PDE5 inhibitor,-10.04,-5.859,7,10,-0.339,-0.176,False
+CYP11A1,Tadalafil,PDE5 inhibitor,-8.03,-2.203,12,16,1.556,2.508,False
+CYP11A1,cGMP,Endogenous nucleotide,-9.652,-6.434,8,8,-0.084,-0.262,False
+CYP11A1,L-Arginine,NOS substrate,-5.589,-4.673,15,14,0.769,0.565,False
+CYP11A1,NOHA,NOS intermediate,-5.845,-5.214,14,11,0.853,0.348,False
+CYP11A1,L-NAME,NOS inhibitor,-6.425,-4.899,13,13,0.715,0.646,False
+CYP11A1,Cholesterol,Steroidogenic substrate,-11.507,-9.499,2,1,-1.336,-1.95,True
+CYP11A1,Pregnenolone,Steroidogenic intermediate,-10.797,-8.375,4,3,-0.701,-0.996,False
+CYP11A1,Progesterone,Steroidogenic intermediate,-10.663,-7.793,5,5,-0.497,-0.429,False
+CYP11A1,Testosterone,Steroid hormone,-11.037,-7.823,3,4,-1.073,-0.434,False
+CYP11A1,Abiraterone,CYP17A1 inhibitor,-12.47,-9.399,1,2,-1.314,-1.02,False
+CYP11A1,SAM,MTase cofactor,-8.44,-5.083,11,12,0.269,0.479,False
+CYP11A1,Sinefungin,MTase inhibitor,-8.679,-5.912,10,9,0.286,0.226,False
+CYP11A1,20-Hydroxyecdysone,Phytoecdysteroid,-10.593,-6.96,6,7,-0.63,-0.309,False
+CYP11A1,Quercetin,Polyphenol,-9.332,-7.147,9,6,0.193,-0.004,False
+CYP11A1,Methylglyoxal,Glycation metabolite,-3.207,-3.042,16,15,1.336,0.807,False
+CYP17A1,Sildenafil,PDE5 inhibitor,-9.404,-3.183,6,14,-0.406,1.527,False
+CYP17A1,Tadalafil,PDE5 inhibitor,-4.385,4.099,15,16,4.498,7.837,False
+CYP17A1,cGMP,Endogenous nucleotide,-8.867,-5.202,7,8,-0.002,-0.003,False
+CYP17A1,L-Arginine,NOS substrate,-4.911,-4.093,14,12,0.744,0.172,False
+CYP17A1,NOHA,NOS intermediate,-5.227,-4.638,13,11,0.768,-0.049,False
+CYP17A1,L-NAME,NOS inhibitor,-5.55,-3.859,12,13,0.887,0.713,False
+CYP17A1,Cholesterol,Steroidogenic substrate,-10.197,-8.232,5,4,-0.729,-1.656,False
+CYP17A1,Pregnenolone,Steroidogenic intermediate,-11.35,-8.797,3,2,-1.957,-2.391,True
+CYP17A1,Progesterone,Steroidogenic intermediate,-11.697,-8.471,2,3,-2.234,-2.08,True
+CYP17A1,Testosterone,Steroid hormone,-10.433,-7.571,4,5,-1.172,-1.155,False
+CYP17A1,Abiraterone,CYP17A1 inhibitor,-12.133,-10.08,1,1,-1.68,-2.674,True
+CYP17A1,SAM,MTase cofactor,-7.89,-4.767,11,10,0.116,-0.178,False
+CYP17A1,Sinefungin,MTase inhibitor,-8.165,-5.036,10,9,0.097,0.129,False
+CYP17A1,20-Hydroxyecdysone,Phytoecdysteroid,-8.77,-5.375,9,7,0.49,0.303,False
+CYP17A1,Quercetin,Polyphenol,-8.811,-6.386,8,6,0.011,-0.216,False
+CYP17A1,Methylglyoxal,Glycation metabolite,-3.273,-3.157,16,15,0.567,-0.281,False
+NS2B-NS3pro,Sildenafil,PDE5 inhibitor,-7.128,-4.906,5,9,0.263,-0.264,False
+NS2B-NS3pro,Tadalafil,PDE5 inhibitor,-8.854,-6.247,1,3,-1.578,-2.577,False
+NS2B-NS3pro,cGMP,Endogenous nucleotide,-7.049,-4.877,6,11,0.208,0.254,False
+NS2B-NS3pro,L-Arginine,NOS substrate,-4.887,-4.357,14,15,-0.84,-0.16,False
+NS2B-NS3pro,NOHA,NOS intermediate,-4.86,-4.745,15,14,-0.472,-0.224,False
+NS2B-NS3pro,L-NAME,NOS inhibitor,-5.207,-4.884,13,10,-0.377,-0.379,False
+NS2B-NS3pro,Cholesterol,Steroidogenic substrate,-7.008,-4.774,7,13,0.853,1.734,False
+NS2B-NS3pro,Pregnenolone,Steroidogenic intermediate,-6.899,-5.553,9,6,0.887,0.786,False
+NS2B-NS3pro,Progesterone,Steroidogenic intermediate,-6.846,-5.408,10,7,1.01,0.915,False
+NS2B-NS3pro,Testosterone,Steroid hormone,-6.964,-5.956,8,5,0.689,0.392,False
+NS2B-NS3pro,Abiraterone,CYP17A1 inhibitor,-7.556,-6.286,3,2,1.29,1.053,False
+NS2B-NS3pro,SAM,MTase cofactor,-6.53,-5.001,12,8,-0.131,-0.48,False
+NS2B-NS3pro,Sinefungin,MTase inhibitor,-6.783,-4.83,11,12,-0.129,0.267,False
+NS2B-NS3pro,20-Hydroxyecdysone,Phytoecdysteroid,-8.055,-6.469,2,1,-0.403,-0.858,False
+NS2B-NS3pro,Quercetin,Polyphenol,-7.348,-6.19,4,4,-0.134,-0.088,False
+NS2B-NS3pro,Methylglyoxal,Glycation metabolite,-3.367,-3.179,16,16,-1.135,-0.371,False
+NS5-MTase,Sildenafil,PDE5 inhibitor,-7.893,-5.149,7,9,0.244,-0.47,False
+NS5-MTase,Tadalafil,PDE5 inhibitor,-8.886,-6.023,1,2,-0.864,-2.316,False
+NS5-MTase,cGMP,Endogenous nucleotide,-8.813,-5.74,2,4,-0.809,-0.572,False
+NS5-MTase,L-Arginine,NOS substrate,-5.347,-4.644,15,15,-0.553,-0.41,False
+NS5-MTase,NOHA,NOS intermediate,-5.638,-4.86,14,14,-0.504,-0.302,False
+NS5-MTase,L-NAME,NOS inhibitor,-6.089,-5.133,13,10,-0.513,-0.592,False
+NS5-MTase,Cholesterol,Steroidogenic substrate,-7.69,-5.105,10,11,0.918,1.44,False
+NS5-MTase,Pregnenolone,Steroidogenic intermediate,-7.947,-5.083,4,12,0.585,1.292,False
+NS5-MTase,Progesterone,Steroidogenic intermediate,-7.889,-5.027,8,13,0.713,1.333,False
+NS5-MTase,Testosterone,Steroid hormone,-7.67,-5.44,11,6,0.73,0.944,False
+NS5-MTase,Abiraterone,CYP17A1 inhibitor,-8.598,-5.837,3,3,0.994,1.538,False
+NS5-MTase,SAM,MTase cofactor,-7.765,-5.313,9,8,-0.62,-0.755,True
+NS5-MTase,Sinefungin,MTase inhibitor,-7.44,-5.557,12,5,-0.039,-0.423,True
+NS5-MTase,20-Hydroxyecdysone,Phytoecdysteroid,-7.946,-5.434,5,7,0.453,0.213,False
+NS5-MTase,Quercetin,Polyphenol,-7.899,-6.398,6,1,0.062,-0.26,False
+NS5-MTase,Methylglyoxal,Glycation metabolite,-3.779,-3.505,16,16,-0.8,-0.66,False

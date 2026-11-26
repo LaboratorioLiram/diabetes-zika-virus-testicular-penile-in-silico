@@ -1,0 +1,13 @@
+{
+  "n_targets": 6,
+  "n_panel": 16,
+  "seeds": [
+    260805,
+    191002,
+    420042
+  ],
+  "redock_mean_top_rmsd": 2.585,
+  "redock_pct_under_2A": 61.1,
+  "max_seed_sd": 0.661,
+  "mean_seed_sd": 0.082
+}

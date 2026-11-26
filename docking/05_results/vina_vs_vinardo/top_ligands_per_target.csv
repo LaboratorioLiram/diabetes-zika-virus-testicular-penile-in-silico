@@ -1,0 +1,13 @@
+target,scoring,top5,bottom3
+PDE5A1,Vina,"Abiraterone, Tadalafil, Progesterone, Cholesterol, Pregnenolone","L-NAME, L-Arginine, Methylglyoxal"
+PDE5A1,Vinardo,"Abiraterone, Progesterone, Tadalafil, Testosterone, Cholesterol","L-Arginine, NOHA, Methylglyoxal"
+eNOS,Vina,"Tadalafil, 20-Hydroxyecdysone, Quercetin, Sinefungin, cGMP","NOHA, L-Arginine, Methylglyoxal"
+eNOS,Vinardo,"L-NAME, Cholesterol, Sinefungin, NOHA, Tadalafil","SAM, Sildenafil, Methylglyoxal"
+CYP11A1,Vina,"Abiraterone, Cholesterol, Testosterone, Pregnenolone, Progesterone","NOHA, L-Arginine, Methylglyoxal"
+CYP11A1,Vinardo,"Cholesterol, Abiraterone, Pregnenolone, Testosterone, Progesterone","L-Arginine, Methylglyoxal, Tadalafil"
+CYP17A1,Vina,"Abiraterone, Progesterone, Pregnenolone, Testosterone, Cholesterol","L-Arginine, Tadalafil, Methylglyoxal"
+CYP17A1,Vinardo,"Abiraterone, Pregnenolone, Progesterone, Cholesterol, Testosterone","Sildenafil, Methylglyoxal, Tadalafil"
+NS2B-NS3pro,Vina,"Tadalafil, 20-Hydroxyecdysone, Abiraterone, Quercetin, Sildenafil","L-Arginine, NOHA, Methylglyoxal"
+NS2B-NS3pro,Vinardo,"20-Hydroxyecdysone, Abiraterone, Tadalafil, Quercetin, Testosterone","NOHA, L-Arginine, Methylglyoxal"
+NS5-MTase,Vina,"Tadalafil, cGMP, Abiraterone, Pregnenolone, 20-Hydroxyecdysone","NOHA, L-Arginine, Methylglyoxal"
+NS5-MTase,Vinardo,"Quercetin, Tadalafil, Abiraterone, cGMP, Sinefungin","NOHA, L-Arginine, Methylglyoxal"

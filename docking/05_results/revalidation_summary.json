@@ -1,0 +1,22 @@
+{
+  "top1_success": 2,
+  "best_retained_success": 5,
+  "n_targets": 6,
+  "mean_top_rmsd": 3.168706654506798,
+  "mean_best_rmsd": 1.3038988234836615,
+  "known_target_top1_raw": 8,
+  "p_raw": 5e-05,
+  "known_target_top1_corrected": 9,
+  "p_corrected": 0.0,
+  "n_known": 12,
+  "expected_by_chance": 2.0,
+  "pooled_r_heavy_atoms_affinity": -0.662028080849474,
+  "per_target_r": {
+    "PDE5A1": -0.8178837095522455,
+    "eNOS": -0.7887574692569306,
+    "CYP11A1": -0.7684806758076986,
+    "CYP17A1": -0.5657854383875555,
+    "NS2B-NS3pro": -0.889916867849707,
+    "NS5-MTase": -0.8500211585341593
+  }
+}

@@ -1,0 +1,13 @@
+compound,known_target,rank_raw_Vina,rank_raw_Vinardo,best_target_raw_Vina,best_target_raw_Vinardo,rank_corrected_Vina,rank_corrected_Vinardo,best_target_corrected_Vina,best_target_corrected_Vinardo
+Sildenafil,PDE5A1,1,1,PDE5A1,PDE5A1,1,1,PDE5A1,PDE5A1
+Tadalafil,PDE5A1,1,1,PDE5A1,PDE5A1,2,1,eNOS,PDE5A1
+cGMP,PDE5A1,2,2,CYP11A1,CYP11A1,6,6,NS5-MTase,NS5-MTase
+L-Arginine,eNOS,1,1,eNOS,eNOS,1,1,eNOS,eNOS
+NOHA,eNOS,1,1,eNOS,eNOS,1,1,eNOS,eNOS
+L-NAME,eNOS,1,1,eNOS,eNOS,1,1,eNOS,eNOS
+Cholesterol,CYP11A1,1,1,CYP11A1,CYP11A1,1,1,CYP11A1,CYP11A1
+Pregnenolone,CYP17A1,1,1,CYP17A1,CYP17A1,1,1,CYP17A1,CYP17A1
+Progesterone,CYP17A1,1,2,CYP17A1,PDE5A1,1,1,CYP17A1,CYP17A1
+Abiraterone,CYP17A1,3,2,CYP11A1,PDE5A1,1,1,CYP17A1,CYP17A1
+SAM,NS5-MTase,4,2,CYP11A1,PDE5A1,1,1,NS5-MTase,NS5-MTase
+Sinefungin,NS5-MTase,5,4,PDE5A1,PDE5A1,3,2,eNOS,eNOS

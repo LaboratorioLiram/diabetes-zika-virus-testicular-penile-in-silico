@@ -1,0 +1,14 @@
+vina     PDE5A1         top  3.49  best9  1.35  aff  -10.31
+vina     eNOS           top  6.15  best9  1.12  aff   -6.59
+vina     CYP11A1        top  0.69  best9  0.69  aff  -11.51
+vina     CYP17A1        top  0.58  best9  0.58  aff  -12.14
+vina     NS2B-NS3pro    top  3.03  best9  2.11  aff   -6.05
+vina     NS5-MTase      top  5.06  best9  1.97  aff   -7.51
+vinardo  PDE5A1         top  0.97  best9  0.97  aff   -7.35
+vinardo  eNOS           top  2.61  best9  1.22  aff   -5.44
+vinardo  CYP11A1        top  0.59  best9  0.59  aff   -9.50
+vinardo  CYP17A1        top  0.47  best9  0.47  aff  -10.09
+vinardo  NS2B-NS3pro    top  4.11  best9  2.08  aff   -4.86
+vinardo  NS5-MTase      top  6.76  best9  4.51  aff   -5.78
+== vina: mean top 3.17 A, top<=2A 2/6, mean best9 1.30 A, best9<=2A 5/6
+== vinardo: mean top 2.58 A, top<=2A 3/6, mean best9 1.64 A, best9<=2A 4/6

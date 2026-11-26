@@ -1,0 +1,200 @@
+{
+  "redock": {
+    "Vina": {
+      "top1_seedmean": 2,
+      "best9_seedmean": 5,
+      "top1_perseed": 6,
+      "best9_perseed": 15,
+      "n_perseed": 18,
+      "mean_top": 3.168706654506798,
+      "median_top": 3.261109547238166,
+      "mean_best": 1.3038988234836615,
+      "median_best": 1.2350192492521797,
+      "sweep_top": {
+        "1.5": 2,
+        "2.0": 2,
+        "2.5": 2,
+        "3.0": 2
+      },
+      "sweep_best": {
+        "1.5": 4,
+        "2.0": 5,
+        "2.5": 6,
+        "3.0": 6
+      },
+      "sweep_top_perseed": {
+        "1.5": 6,
+        "2.0": 6,
+        "2.5": 7,
+        "3.0": 8
+      },
+      "mean_first_nn_rank": 2.0,
+      "n_nn_found": 15,
+      "mean_score_gap": 0.12166666666666665
+    },
+    "Vinardo": {
+      "top1_seedmean": 3,
+      "best9_seedmean": 4,
+      "top1_perseed": 11,
+      "best9_perseed": 13,
+      "n_perseed": 18,
+      "mean_top": 2.584694238411697,
+      "median_top": 1.7910395965166683,
+      "mean_best": 1.6404416346739723,
+      "median_best": 1.0932565512257497,
+      "sweep_top": {
+        "1.5": 3,
+        "2.0": 3,
+        "2.5": 3,
+        "3.0": 4
+      },
+      "sweep_best": {
+        "1.5": 4,
+        "2.0": 4,
+        "2.5": 5,
+        "3.0": 5
+      },
+      "sweep_top_perseed": {
+        "1.5": 11,
+        "2.0": 11,
+        "2.5": 11,
+        "3.0": 13
+      },
+      "mean_first_nn_rank": 1.7692307692307692,
+      "n_nn_found": 13,
+      "mean_score_gap": 0.09846153846153848
+    }
+  },
+  "paired_redock": {
+    "top": {
+      "vina_lower": 2,
+      "vinardo_lower": 4,
+      "p_sign": 0.6875,
+      "mean_diff_vina_minus_vinardo": 0.584012416095101,
+      "ci95": [
+        -0.8875607680125016,
+        2.119550231853367
+      ]
+    },
+    "best": {
+      "vina_lower": 2,
+      "vinardo_lower": 4,
+      "p_sign": 0.6875,
+      "mean_diff_vina_minus_vinardo": -0.33654281119031076,
+      "ci95": [
+        -1.250682671195006,
+        0.19827198506458324
+      ]
+    }
+  },
+  "within_target_auc_posthoc": {
+    "Vina": {
+      "auc_raw": 0.6147811447811449,
+      "auc_corrected": 0.8485185185185186
+    },
+    "Vinardo": {
+      "auc_raw": 0.828888888888889,
+      "auc_corrected": 0.8833333333333332
+    }
+  },
+  "recovery": {
+    "Vina": {
+      "hits_raw": 8,
+      "p_raw": 5e-05,
+      "hits_corrected": 9,
+      "p_corrected": 0.0,
+      "mean_rank_raw": 1.8333333333333333,
+      "mean_rank_corrected": 1.6666666666666667,
+      "top2_raw": 9,
+      "top2_corrected": 10,
+      "per_seed_raw": [
+        8,
+        8,
+        8
+      ],
+      "per_seed_corrected": [
+        10,
+        9,
+        9
+      ]
+    },
+    "Vinardo": {
+      "hits_raw": 7,
+      "p_raw": 0.00125,
+      "hits_corrected": 10,
+      "p_corrected": 0.0,
+      "mean_rank_raw": 1.5833333333333333,
+      "mean_rank_corrected": 1.5,
+      "top2_raw": 11,
+      "top2_corrected": 11,
+      "per_seed_raw": [
+        7,
+        7,
+        8
+      ],
+      "per_seed_corrected": [
+        10,
+        9,
+        10
+      ]
+    }
+  },
+  "recovery_discordant": {
+    "raw": {
+      "only_vina": 1,
+      "only_vinardo": 0,
+      "p_exact": 1.0,
+      "vina_compounds": [
+        "Progesterone"
+      ],
+      "vinardo_compounds": []
+    },
+    "corrected": {
+      "only_vina": 0,
+      "only_vinardo": 1,
+      "p_exact": 1.0,
+      "vina_compounds": [],
+      "vinardo_compounds": [
+        "Tadalafil"
+      ]
+    }
+  },
+  "sildenafil": [
+    {
+      "scoring": "Vina",
+      "sildenafil_PDE5A1_mean_affinity": -10.307,
+      "rank_in_PDE5A1_of_16": 6,
+      "rank_in_PDE5A1_by_seed": "6/7/6",
+      "rank_in_PDE5A1_corrected_of_16": 4,
+      "tadalafil_rank_PDE5A1": 2,
+      "top3_ligands_PDE5A1": "Abiraterone, Tadalafil, Progesterone",
+      "sildenafil_target_rank_raw": 1,
+      "sildenafil_target_rank_corrected": 1,
+      "sildenafil_best_target_raw": "PDE5A1"
+    },
+    {
+      "scoring": "Vinardo",
+      "sildenafil_PDE5A1_mean_affinity": -7.348,
+      "rank_in_PDE5A1_of_16": 8,
+      "rank_in_PDE5A1_by_seed": "8/8/8",
+      "rank_in_PDE5A1_corrected_of_16": 4,
+      "tadalafil_rank_PDE5A1": 3,
+      "top3_ligands_PDE5A1": "Abiraterone, Progesterone, Tadalafil",
+      "sildenafil_target_rank_raw": 1,
+      "sildenafil_target_rank_corrected": 1,
+      "sildenafil_best_target_raw": "PDE5A1"
+    }
+  ],
+  "agreement_overall": {
+    "level": "all 96 cells",
+    "name": "all",
+    "spearman_raw": 0.8362955653044741,
+    "spearman_corrected": 0.8969343461747152,
+    "best_ligand_Vina": "",
+    "best_ligand_Vinardo": ""
+  },
+  "consistency_with_scoring_benchmark_max_abs_diff_A": {
+    "Vina": 0.0004582204571221826,
+    "Vinardo": 0.00039976596782764773
+  }
+}

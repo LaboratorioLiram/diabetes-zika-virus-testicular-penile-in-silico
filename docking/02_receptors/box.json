@@ -1,0 +1,110 @@
+{
+  "PDE5A1": {
+    "center": [
+      1.678,
+      68.311,
+      83.835
+    ],
+    "size": [
+      22.5,
+      25.689,
+      22.5
+    ],
+    "ref_ligand": [
+      "VIA",
+      "A",
+      1000
+    ],
+    "ref_ligand_name": "Sildenafil"
+  },
+  "eNOS": {
+    "center": [
+      24.328,
+      14.849,
+      23.498
+    ],
+    "size": [
+      22.5,
+      22.5,
+      22.5
+    ],
+    "ref_ligand": [
+      "HAR",
+      "A",
+      512
+    ],
+    "ref_ligand_name": "N-omega-hydroxy-L-arginine"
+  },
+  "CYP11A1": {
+    "center": [
+      15.428,
+      -6.983,
+      17.418
+    ],
+    "size": [
+      22.5,
+      22.875,
+      22.5
+    ],
+    "ref_ligand": [
+      "CLR",
+      "A",
+      602
+    ],
+    "ref_ligand_name": "Cholesterol"
+  },
+  "CYP17A1": {
+    "center": [
+      27.458,
+      -1.258,
+      32.953
+    ],
+    "size": [
+      22.5,
+      23.726,
+      22.5
+    ],
+    "ref_ligand": [
+      "AER",
+      "A",
+      601
+    ],
+    "ref_ligand_name": "Abiraterone"
+  },
+  "NS2B-NS3pro": {
+    "center": [
+      -7.912,
+      3.977,
+      -13.983
+    ],
+    "size": [
+      22.5,
+      22.5,
+      24.607
+    ],
+    "ref_ligand": [
+      "7HS",
+      "B",
+      201
+    ],
+    "ref_ligand_name": "Dipeptide inhibitor (compound 7HS)"
+  },
+  "NS5-MTase": {
+    "center": [
+      10.974,
+      2.53,
+      1.812
+    ],
+    "size": [
+      22.5,
+      22.5,
+      24.228
+    ],
+    "ref_ligand": [
+      "SAM",
+      "A",
+      301
+    ],
+    "ref_ligand_name": "S-adenosyl-L-methionine"
+  }
+}

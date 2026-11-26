@@ -1,0 +1,11 @@
+target,scoring,n_known,n_other,auc_raw,auc_corrected,known_in_top3_raw,known_ligands,ranks_of_known_raw
+PDE5A1,Vina,3,9,0.667,0.704,1,"Sildenafil, Tadalafil, cGMP","Sildenafil:6, Tadalafil:2, cGMP:10"
+PDE5A1,Vinardo,3,9,0.63,0.778,1,"Sildenafil, Tadalafil, cGMP","Sildenafil:8, Tadalafil:3, cGMP:10"
+eNOS,Vina,3,9,0.148,0.889,0,"L-Arginine, NOHA, L-NAME","L-Arginine:15, NOHA:14, L-NAME:8"
+eNOS,Vinardo,3,9,0.815,0.889,1,"L-Arginine, NOHA, L-NAME","L-Arginine:9, NOHA:4, L-NAME:1"
+CYP11A1,Vina,1,11,0.909,1.0,1,Cholesterol,Cholesterol:2
+CYP11A1,Vinardo,1,11,1.0,1.0,1,Cholesterol,Cholesterol:1
+CYP17A1,Vina,3,9,1.0,1.0,3,"Pregnenolone, Progesterone, Abiraterone","Pregnenolone:3, Progesterone:2, Abiraterone:1"
+CYP17A1,Vinardo,3,9,1.0,1.0,3,"Pregnenolone, Progesterone, Abiraterone","Pregnenolone:2, Progesterone:3, Abiraterone:1"
+NS5-MTase,Vina,2,10,0.35,0.65,0,"SAM, Sinefungin","SAM:9, Sinefungin:12"
+NS5-MTase,Vinardo,2,10,0.7,0.75,0,"SAM, Sinefungin","SAM:8, Sinefungin:5"
