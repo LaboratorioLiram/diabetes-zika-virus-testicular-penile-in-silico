@@ -100,3 +100,7 @@ python 10_figure_vina_vs_vinardo.py
 ## Outputs
 
 The stored outputs were produced by these scripts with the seeds above. Re-running a script overwrites them.
+
+## License
+
+The code is released under the MIT License (see `LICENSE`). Structures, tables and other data files derive from public sources (RCSB PDB, UniProt, ChEMBL, STRING, Reactome, CTD) and remain subject to the terms of those resources.
